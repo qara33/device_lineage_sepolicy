@@ -20,3 +20,6 @@ add_service(system_server, lmo_freeform_service);
 
 # TrickyStore certificate post-processor
 add_service(system_server, trickystore_cert_processor_service)
+
+# Let system server set vbmeta prop
+set_prop(system_server, bootloader_prop)
