@@ -11,3 +11,6 @@ adbroot_service                           u:object_r:adbroot_service:s0
 
 # Freeform
 lmo_freeform                              u:object_r:lmo_freeform_service:s0
+
+# TrickyStore certificate post-processor
+trickystore_cert_processor.service        u:object_r:trickystore_cert_processor_service:s0
